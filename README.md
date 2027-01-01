@@ -59,6 +59,6 @@ I am passionate about advancing **Artificial Intelligence**, **Computer Vision**
 </div>
 <br/>
 <p align="center">
-  <sub><sup>Copyright &#169; 2026 Arnab Das. All Rights Reserved.</sup></sub>
+  <sub><sup>Copyright &#169; 2027 Arnab Das. All Rights Reserved.</sup></sub>
 </p>
 
